@@ -1,0 +1,6 @@
+{
+  "name": "Lizette's Hair Salon",
+  "description": "Professional hair care, haircutting, coloring, styling, and beauty services in Haltom City, TX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
